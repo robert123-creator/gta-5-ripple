@@ -5,7 +5,7 @@
 **GTA 5 Online** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID Rockstar AC banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/mIJiUOzLBWG8740wE"><img src="button.svg" alt="Full instructions" height="46"></a>
+  <a href="https://share.google/7FoLe8gU3ikE9UI8E"><img src="button.svg" alt="Full instructions" height="46"></a>
 </p>
 
 ## 🧊 The Portable Loader Build
